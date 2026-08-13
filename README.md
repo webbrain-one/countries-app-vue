@@ -1,3 +1,5 @@
+
+
 # countries-app
 
 ## Description
@@ -26,7 +28,21 @@ This is a Vue.js App made to interact with a Appwrite Server
 
 ![alt text](https://github.com/Anstroy/countries-app/blob/master/public/search.gif?raw=true)
 
-### To run it simply run
+### Setup & Running
+
+First, install the project dependencies:
+
+```
+yarn install
+```
+
+#### or
+
+```
+npm install
+```
+
+Then, to start the development server:
 
 ```
 yarn serve
